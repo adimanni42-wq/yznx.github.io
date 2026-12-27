@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yznx. | My Website</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#08080d;color:#f5f5f7;font-family:Arial,sans-serif;line-height:1.6}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font:inherit}
+header{position:sticky;top:0;z-index:5;background:#090910;border-bottom:1px solid #292938;padding:15px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px}
+.logo{font-size:26px;font-weight:900;color:#b66cff}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:#bbb;font-size:14px}
+nav a:hover{color:#c084fc}
+section{padding:75px 8%;scroll-margin-top:65px}
+.hero{min-height:75vh;display:flex;flex-direction:column;justify-content:center}
+.tag{color:#c084fc;letter-spacing:3px;font-weight:bold}
+h1{font-size:clamp(45px,9vw,85px);line-height:1.1;margin:18px 0}
+h1 span{color:#a855f7}
+.subtitle{color:#aaa;max-width:600px;font-size:18px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{display:inline-block;padding:12px 21px;border-radius:9px;background:#9333ea;color:white;border:1px solid #9333ea}
+.btn.secondary{background:transparent;border-color:#555}
+.btn:hover,button:hover{filter:brightness(1.2)}
+.section-title{font-size:34px;margin-bottom:10px}
+.section-desc{color:#999;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px}
+.card{background:#11111a;border:1px solid #292938;border-radius:15px;padding:22px;margin-bottom:18px}
+.card h3{font-size:20px;margin-bottom:7px}
+.card p{color:#aaa;font-size:14px}
+.card .btn{margin-top:15px}
+.game{text-align:center}
+canvas{display:block;width:min(100%,360px);height:auto;margin:15px auto;background:#050509;border:2px solid #9333ea;border-radius:10px}
+.game button{background:#29213a;color:white;border:1px solid #7542a8;border-radius:8px;padding:10px 16px;margin:4px}
+#ticBoard{display:grid;grid-template-columns:repeat(3,85px);gap:7px;justify-content:center;margin:18px auto}
+.cell{height:85px;background:#20202d;border:1px solid #7542a8;border-radius:10px;color:#d8b4fe;font-size:35px}
+.cell:disabled{opacity:1}
+#reactionBox{background:#29213a;border:2px solid #7542a8;border-radius:12px;padding:40px 12px;margin:15px auto;max-width:450px;cursor:pointer;user-select:none}
+#reactionBox.ready{background:#166534}
+#reactionBox.waiting{background:#9a3412}
+footer{text-align:center;padding:28px;color:#777;border-top:1px solid #242430}
+footer span{color:#a855f7}
+@media(max-width:600px){header{align-items:flex-start;padding:13px 4%}nav{gap:9px}nav a{font-size:12px}section{padding:60px 6%}}
+</style>
+</head>
+<body>
+
+<header>
+<a class="logo" href="#home">yznx.</a>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#games">Games</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<p class="tag">DEVELOPER & CREATOR</p>
+<h1>Hey, I'm <span>yznx.</span></h1>
+<p class="subtitle">Minecraft developer, Discord bot creator and web developer. I build projects, experiment with ideas and turn them into reality.</p>
+<div class="buttons">
+<a class="btn" href="#projects">My projects</a>
+<a class="btn secondary" href="#games">Play games</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">Who is yznx?</h2>
+<p class="section-desc">I enjoy creating digital projects, building Minecraft experiences, developing Discord bots and learning new technologies.</p>
+<div class="grid">
+<div class="card"><h3>Minecraft</h3><p>Server development, plugins and custom gameplay.</p></div>
+<div class="card"><h3>Discord</h3><p>Community tools, bots and server management.</p></div>
+<div class="card"><h3>Web Development</h3><p>Websites, dashboards and interactive experiences.</p></div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">My Projects</h2>
+<p class="section-desc">Some projects I've worked on or planned.</p>
+<div class="grid">
+<div class="card"><h3>Rankify</h3><p>A Minecraft rank and permissions project.</p><a class="btn" href="https://github.com/adimanni42-wq/Rankify-plug-in-" target="_blank" rel="noopener">View project</a></div>
+<div class="card"><h3>DementionCore</h3><p>A custom Minecraft plugin project.</p><a class="btn" href="https://github.com/adimanni42-wq" target="_blank" rel="noopener">GitHub</a></div>
+<div class="card"><h3>CombinedCore</h3><p>A Minecraft plugin concept combining enchantments and item fusion.</p><a class="btn" href="https://github.com/adimanni42-wq" target="_blank" rel="noopener">GitHub</a></div>
+<div class="card"><h3>Nexus Hosting</h3><p>A Minecraft hosting platform concept.</p><a class="btn" href="https://github.com/adimanni42-wq" target="_blank" rel="noopener">GitHub</a></div>
+<div class="card"><h3>Phantom SMP</h3><p>A Java and Bedrock Minecraft survival server project.</p></div>
+<div class="card"><h3>Enchant SMP</h3><p>A Minecraft SMP concept with unusual enchantments.</p></div>
+</div>
+</section>
+
+<section id="games">
+<h2 class="section-title">Mini Games</h2>
+<p class="section-desc">Choose a game and have fun.</p>
+
+<div class="card game">
+<h3>🐍 Snake</h3>
+<p>Collect food and avoid hitting yourself or the walls.</p>
+<canvas id="snakeCanvas" width="360" height="360"></canvas>
+<p id="snakeScore">Score: 0</p>
+<p id="snakeMessage">Press Start to play.</p>
+<button onclick="startSnake()">Start / Restart</button>
+<div><button onclick="changeDirection('up')">▲</button></div>
+<div>
+<button onclick="changeDirection('left')">◀</button>
+<button onclick="changeDirection('down')">▼</button>
+<button onclick="changeDirection('right')">▶</button>
+</div>
+</div>
+
+<div class="card game">
+<h3>⭕ Tic-Tac-Toe</h3>
+<p>Two players, one device. Get three in a row!</p>
+<div id="ticBoard"></div>
+<p id="ticStatus">X's turn</p>
+<button onclick="resetTic()">Restart game</button>
+</div>
+
+<div class="card game">
+<h3>⚡ Reaction Test</h3>
+<p>Wait for green, then tap as quickly as possible.</p>
+<div id="reactionBox" onclick="reactionClick()">
+<h3 id="reactionText">Tap to start</h3>
+</div>
+<p id="reactionResult">Your time will appear here.</p>
+<button onclick="startReaction()">Start test</button>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Find me online</h2>
+<p class="section-desc">Check out my work and projects.</p>
+<div class="buttons">
+<a class="btn" href="https://github.com/adimanni42-wq" target="_blank" rel="noopener">GitHub</a>
+<a class="btn secondary" href="mailto:adi.manni42@gmail.com">Email me</a>
+</div>
+</section>
+
+<footer>Made by <span>yznx.</span></footer>
+
+<script>
+// SNAKE
+const canvas=document.getElementById("snakeCanvas");
+const ctx=canvas.getContext("2d");
+const tile=18;
+let snake=[],food={},dx=1,dy=0,score=0,snakeTimer=null,snakeRunning=false;
+
+function placeFood(){
+food={x:Math.floor(Math.random()*20),y:Math.floor(Math.random()*20)};
+if(snake.some(p=>p.x===food.x&&p.y===food.y))placeFood();
+}
+function drawSnake(){
+ctx.fillStyle="#050509";ctx.fillRect(0,0,360,360);
+ctx.fillStyle="#a855f7";
+snake.forEach(p=>ctx.fillRect(p.x*tile+1,p.y*tile+1,16,16));
+ctx.fillStyle="#ef4444";ctx.fillRect(food.x*tile+2,food.y*tile+2,14,14);
+}
+function startSnake(){
+clearInterval(snakeTimer);
+snake=[{x:10,y:10},{x:9,y:10},{x:8,y:10}];
+dx=1;dy=0;score=0;snakeRunning=true;
+document.getElementById("snakeScore").textContent="Score: 0";
+document.getElementById("snakeMessage").textContent="Good luck!";
+placeFood();drawSnake();snakeTimer=setInterval(moveSnake,125);
+}
+function moveSnake(){
+let head={x:snake[0].x+dx,y:snake[0].y+dy};
+if(head.x<0||head.x>=20||head.y<0||head.y>=20||snake.some((p,i)=>i>0&&p.x===head.x&&p.y===head.y)){
+clearInterval(snakeTimer);snakeRunning=false;
+document.getElementById("snakeMessage").textContent="Game over! Press Start to try again.";
+return;
+}
+snake.unshift(head);
+if(head.x===food.x&&head.y===food.y){
+score+=10;document.getElementById("snakeScore").textContent="Score: "+score;placeFood();
+}else snake.pop();
+drawSnake();
+}
+function changeDirection(dir){
+if(!snakeRunning)return;
+if(dir==="up"&&dy!==1){dx=0;dy=-1}
+if(dir==="down"&&dy!==-1){dx=0;dy=1}
+if(dir==="left"&&dx!==1){dx=-1;dy=0}
+if(dir==="right"&&dx!==-1){dx=1;dy=0}
+}
+document.addEventListener("keydown",e=>{
+const keys={ArrowUp:"up",ArrowDown:"down",ArrowLeft:"left",ArrowRight:"right"};
+if(keys[e.key]){e.preventDefault();changeDirection(keys[e.key]);}
+});
+drawSnake();
+
+// TIC TAC TOE
+let board=Array(9).fill(""),current="X",ticOver=false;
+function renderTic(){
+const el=document.getElementById("ticBoard");el.innerHTML="";
+board.forEach((value,i)=>{
+const b=document.createElement("button");
+b.className="cell";b.textContent=value;b.disabled=!!value||ticOver;
+b.onclick=()=>playTic(i);el.appendChild(b);
+});
+}
+function playTic(i){
+if(board[i]||ticOver)return;
+board[i]=current;
+const wins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+if(wins.some(line=>line.every(n=>board[n]===current))){
+document.getElementById("ticStatus").textContent=current+" wins!";ticOver=true;
+}else if(board.every(Boolean)){
+document.getElementById("ticStatus").textContent="It's a draw!";ticOver=true;
+}else{
+current=current==="X"?"O":"X";
+document.getElementById("ticStatus").textContent=current+"'s turn";
+}
+renderTic();
+}
+function resetTic(){
+board=Array(9).fill("");current="X";ticOver=false;
+document.getElementById("ticStatus").textContent="X's turn";renderTic();
+}
+renderTic();
+
+// REACTION TEST
+let reactionState="idle",reactionStart=0,reactionTimer=null;
+const reactionBox=document.getElementById("reactionBox");
+function startReaction(){
+clearTimeout(reactionTimer);reactionState="waiting";
+reactionBox.className="waiting";
+document.getElementById("reactionText").textContent="Wait for green...";
+document.getElementById("reactionResult").textContent="Don't tap yet!";
+reactionTimer=setTimeout(()=>{
+reactionState="ready";reactionStart=performance.now();
+reactionBox.className="ready";
+document.getElementById("reactionText").textContent="TAP NOW!";
+},1500+Math.random()*3000);
+}
+function reactionClick(){
+if(reactionState==="waiting"){
+clearTimeout(reactionTimer);reactionState="idle";reactionBox.className="";
+document.getElementById("reactionText").textContent="Too early!";
+document.getElementById("reactionResult").textContent="Press Start to try again.";
+}else if(reactionState==="ready"){
+let time=Math.round(performance.now()-reactionStart);
+reactionState="idle";reactionBox.className="";
+document.getElementById("reactionText").textContent="Nice!";
+document.getElementById("reactionResult").textContent="Your time: "+time+" ms";
+}else startReaction();
+}
+</script>
+</body>
+</html>
